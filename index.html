@@ -2,9 +2,29 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#142442;font:15px/1.5 Arial,sans-serif}button,input,select{font:inherit;cursor:pointer}button,select{background:white;border:1px solid #dce1eb;border-radius:9px;padding:8px 13px;color:inherit}button:hover{background:#edf3ff}aside{background:#101f3c;color:white;width:265px;position:fixed;inset:0 auto 0 0;padding:24px 15px;overflow:auto}header{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:bold}aside header{padding:0 6px}small,.muted{color:#60708a;font-size:13px}aside small{color:#aabedc;display:block;font-weight:400}.cap{font:bold 11px Arial;letter-spacing:1.55px;color:#859dbf;margin:32px 12px 12px}nav button{display:flex;gap:12px;align-items:center;width:100%;background:none;text-align:left;color:#dce5f6;border:0;padding:11px 10px;font-size:14px;margin:2px 0}nav span{width:26px;color:#91aacd;font:13px monospace}nav button:hover{background:#22375c}nav .active,.primary{background:#285dda;color:white;border-color:transparent}.active span{color:white}nav i{margin-left:auto;color:#79ebce}progress{width:100%;height:7px;accent-color:#54dbba}main{margin-left:265px}.bar{display:flex;justify-content:space-between;align-items:center;padding:16px 4%;background:white;border-bottom:1px solid #dfe4ee}.wrap{max-width:1260px;margin:auto;padding:30px 4%}.blue{color:#2458cb;font-weight:bold}h1{font-size:clamp(25px,2.5vw,36px);letter-spacing:-.8px;margin:6px 0}p{margin:6px 0 16px}h2{font-size:18px;margin:0 0 12px}.tabs{display:flex;gap:24px;border-bottom:1px solid #d7dfea;margin:16px 0 22px}.tabs button{border:0;border-bottom:3px solid transparent;background:none;padding:12px 0;border-radius:0;color:#586783}.tabs .chosen{color:#2458cb;border-color:#2458cb;font-weight:bold}.grid{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:18px}article{background:white;border:1px solid #dfe5ef;border-radius:16px;padding:22px;box-shadow:0 3px 6px #19396e04;min-width:0}.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.row h2{margin:0}output{color:#214fbc;background:#edf3ff;padding:3px 8px;border-radius:6px;font-weight:bold;font-variant-numeric:tabular-nums}label{display:block;font-size:14px;margin-top:22px}input{width:100%;accent-color:#285dda;margin:13px 0 0}canvas{width:100%;height:282px;display:block;touch-action:pan-y}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:14px 0}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;border-top:1px solid #e6ebf4;padding-top:16px;gap:8px}.stats strong{display:block;font-size:20px;overflow-wrap:anywhere}.note{background:#e8f0ff;border-left:4px solid #3263d3;padding:16px 20px;border-radius:8px;margin-top:18px}.formula{font:21px/1.7 Georgia;background:#f4f7fc;padding:18px;margin:18px 0}.answer{display:block;width:100%;text-align:left;margin:8px 0}.good{background:#dcf7ed;color:#086445}.bad{background:#fff0ee;color:#aa3329}.primary:hover{background:#1449b9}#menu{display:none}footer{margin-top:24px}.quiz{margin-bottom:14px}#tip{min-height:20px}
 @media(max-width:1050px){.grid{grid-template-columns:1fr}#controls{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}}@media(max-width:780px){aside{display:none;z-index:3;top:64px;width:min(330px,100%)}aside.open{display:block}main{margin:0}#menu{display:block}.bar{position:sticky;top:0;z-index:2;height:64px}.bar small{display:none}.wrap{padding-top:18px}article{padding:14px}.tabs{gap:16px;font-size:14px}.stats strong{font-size:16px}canvas{height:225px}#controls{display:block}}
+[hidden]{display:none!important}
+body{background:#f3f6fa}aside{background:linear-gradient(165deg,#0b213e,#11264b 60%,#0d1934)}
+#topics{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 18px}
+#topics button{font-weight:bold;font-size:14px;border-radius:22px;padding:8px 15px}
+#topics .sel{background:#113b62;color:white;border-color:#113b62}
+.wrap{padding-top:20px}.tabs{margin:8px 0 16px}.grid{grid-template-columns:minmax(0,1fr) 286px;align-items:start}
+#controls select{display:block;width:100%;margin-top:5px;font-size:14px}
+#controls label{margin-top:13px}#controls input{margin-top:8px}
+output:empty{display:none}#mission{margin-top:14px;padding:17px 21px;border-radius:15px;color:white;background:linear-gradient(115deg,#112957,#164777)}
+#mission b{color:#70edda}#mission button{font-size:14px;background:#d9fffa;color:#113e55;font-weight:bold;border:0}
+#mission form{display:flex;gap:10px}#mission input{cursor:text;margin:0;min-width:0;padding:9px 10px;border:0;border-radius:7px}#feedback{margin-top:6px}
+details{border:1px solid #dce5ef;background:white;border-radius:12px;padding:12px 17px;margin:14px 0}
+summary{cursor:pointer;color:#1955b3;font-weight:bold}details[open] summary{margin-bottom:10px}textarea{display:block;width:100%;height:130px;margin:10px 0}
+.scroll{overflow:auto;margin:12px 0 20px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+td,th{text-align:right;padding:10px;border-bottom:1px solid #e4ecf7;white-space:nowrap}td:first-child,th:first-child{text-align:left}th{background:#e8f1fb;color:#204976}tr:nth-child(even){background:#f7faff}
+.stats strong{color:#15499a}canvas{height:248px}nav button{padding:10px 6px;gap:6px}nav button small{font-size:12px}
+@media(max-width:1050px){.grid{grid-template-columns:1fr}#controls label{min-width:0}}
+@media(max-width:780px){#topics button{font-size:13px;padding:7px 10px}.tabs{font-size:13px}#mission{padding:14px}.stats>div{min-width:0}canvas{height:195px}.bar{font-size:14px}#menu{white-space:nowrap}.formula{font-size:17px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tabs{gap:0}.tabs button+button{margin-left:20px}#topics{gap:0}#topics button{margin:0 6px 6px 0}.legend span{margin-right:8px}#mission button{margin-left:6px}nav button span{margin-right:4px}aside header svg{margin-right:6px}
+@media(max-width:410px){.tabs button+button{margin-left:11px}.tabs{font-size:12px}#topics button{font-size:12px;padding:6px 9px}}
 </style>
-<aside><header><svg width="40" height="40" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#3267ed"/><path d="M5 23H11L15 12L21 30L26 16L29 21H35" stroke="white" stroke-width="2.5" fill="none"/></svg><div>Χρονοσειρές<small>ΑΠΘ · 12YE01</small></div></header><div class="cap">ΕΝΟΤΗΤΕΣ ΜΑΘΗΜΑΤΟΣ</div><nav></nav><div style="padding:14px"><small id="score"></small><progress max="24"></progress></div></aside>
-<main><div class="bar"><button id="menu">☰ Ύλη</button><small>ΑΠΘ　 /　 Τμήμα Οικονομικών Επιστημών</small><b>Ανάλυση Χρονοσειρών</b></div><div class="wrap"><div class="blue" id="code"></div><h1></h1><p id="intro"></p><div class="tabs"></div><section></section><footer class="row"><small>Εμμανουήλ Τραχανάς · 12YE01</small><button id="next"></button></footer></div></main>
+<aside><header><svg width="40" height="40" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#3267ed"/><path d="M5 23H11L15 12L21 30L26 16L29 21H35" stroke="white" stroke-width="2.5" fill="none"/></svg><div>Χρονοσειρές<small>ΑΠΘ · 12YE01　/　v2</small></div></header><div class="cap">ΕΝΟΤΗΤΕΣ　/　ΕΡΓΑΣΤΗΡΙΑ</div><nav></nav><div style="padding:14px"><small id="score"></small><progress max="24"></progress></div></aside>
+<main><div class="bar"><button id="menu">☰ Ύλη</button><small>ΑΠΘ　 /　 Τμήμα Οικονομικών Επιστημών</small><b>Ανάλυση Χρονοσειρών</b></div><div class="wrap"><div class="blue" id="code"></div><div id="topics"></div><h1></h1><p id="intro"></p><div class="tabs"></div><section></section><footer class="row"><small>Εμμανουήλ Τραχανάς · 12YE01</small><button id="next"></button></footer></div></main>
 <script>
 const $=s=>document.querySelector(s),seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)),sum=a=>a.reduce((x,y)=>x+y,0),fmt=x=>typeof x==='number'?x.toLocaleString('el-GR',{maximumFractionDigits:3}):x
 let seed=17
@@ -46,7 +66,7 @@ function normal(z){let u=Math.abs(a+b*z),k=1/(1+.2316419*u),r=Math.exp(-u*u/2)/M
 return [x,{'Logit':x.map(l),'Probit':x.map(normal)},['P Logit',p,'P Probit',normal(t),'∂P/∂X Logit',b*p*(1-p)],'Ο τελευταίος δείκτης είναι η οριακή επίδραση στο επιλεγμένο X. Οι δύο καμπύλες χρησιμοποιούν ίδιες αριθμητικές παραμέτρους για διδακτική σύγκριση.']},
 'Λ(z) = 1/(1 + exp(−z))　 ·　 Probit = Φ(z)　 ·　 z = α + βX','Η Φ είναι η αθροιστική συνάρτηση της τυπικής κανονικής. Στο Logit, αύξηση του X κατά μία μονάδα πολλαπλασιάζει τον λόγο P/(1−P) επί exp(β). Το γραμμικό υπόδειγμα πιθανότητας μπορεί να δώσει προβλέψεις εκτός [0,1].',
 ['Για z = 0 ποια πιθανότητα δίνουν τα δύο υποδείγματα;|0,5|0|1|Οι δύο κατανομές είναι συμμετρικές γύρω από το μηδέν.','Για β = 2 και P = 0,5 ποια είναι η οριακή επίδραση Logit;|0,5|2|1|Υπολογίζουμε 2 × 0,5 × 0,5.'])
-add('09','Στασιμότητα','Στασιμότητα και μοναδιαία ρίζα','Μεταβάλετε το ρ στο AR(1) και συγκρίνετε τη χρονοσειρά με τις πρώτες διαφορές της.','Προσομοίωση AR(1)','Περίοδος t',[['Συντελεστής · ρ',-.95,1,.01,.85],['Σταθερός όρος · α',-.5,.5,.05,0],['Τυπική απόκλιση · σ',.1,3,.1,1]],(r,a,s)=>{
+add('09','ADF · PP','Στασιμότητα και μοναδιαία ρίζα','Μεταβάλετε το ρ στο AR(1) και συγκρίνετε τη χρονοσειρά με τις πρώτες διαφορές της.','Προσομοίωση AR(1)','Περίοδος t',[['Συντελεστής · ρ',-.95,1,.01,.85],['Σταθερός όρος · α',-.5,.5,.05,0],['Τυπική απόκλιση · σ',.1,3,.1,1]],(r,a,s)=>{
 let e=noise(),v=0,d=[],x=seq(150,i=>i+1),y=x.map(()=>{let prev=v;v=a+r*v+s*e();d.push(v-prev);return v})
 return [x,{'Επίπεδα Yₜ':y,'Διαφορές ΔYₜ':d},['Διαδικασία',r===1?'I(1)':'I(0)','Μακρ. μέσος',r===1?'—':a/(1-r),'Επίδραση στο t+10',r**10],r===1?'Μοναδιαία ρίζα. Κάθε καινοτομία έχει μόνιμη επίδραση και ΔYₜ = α + uₜ.':'Θέστε ρ = 1 χωρίς να αλλάξετε τις καινοτομίες. Συγκρίνετε τη διάρκεια της επίδρασης μιας μοναδιαίας διαταραχής.']},
 'Yₜ = α + ρYₜ₋₁ + uₜ　 ·　 ΔYₜ = α + (ρ − 1)Yₜ₋₁ + uₜ','Η προσομοίωση ξεκινά από Y₀ = 0. Για |ρ| < 1 υπάρχει στάσιμη λύση με διακύμανση σ²/(1−ρ²). Η ένδειξη I(0) ή I(1) βασίζεται στην παράμετρο της διαδικασίας. Στον ADF η H₀ είναι η μοναδιαία ρίζα και προστίθενται υστερήσεις των πρώτων διαφορών για τον έλεγχο της αυτοσυσχέτισης.',
@@ -73,16 +93,12 @@ try{done=JSON.parse(localStorage.ts12||'{}')}catch{}
 function progressUpdate(){
 let n=Object.keys(done).length
 $('#score').textContent=n+' / 24 σωστές απαντήσεις';$('progress').value=n
-$('nav').innerHTML=lessons.map((l,i)=>'<button class="'+(i===index?'active':'')+'" onclick="go('+i+')"><span>'+l.id+'</span>'+l.name+(done[l.id+'-0']&&done[l.id+'-1']?'<i>✓</i>':'')+'</button>').join('')
+$('nav').innerHTML=lessons.map((l,i)=>'<button class="'+(i===index?'active':'')+'" onclick="navigate('+i+')"><span>'+l.id+'</span>'+l.name+'<small style="margin-left:auto">'+labs[i].length+'</small>'+(done[l.id+'-0']&&done[l.id+'-1']?'<i>✓</i>':'')+'</button>').join('')
 }
-function go(i){location.hash=lessons[i].id;start(i)}
-function start(i){
-index=i;L=lessons[i];tab=0;seed=17;$('aside').classList.remove('open');progressUpdate()
-$('#code').textContent='Ενότητα '+L.id+'　 /　 '+L.name;$('h1').textContent=L.title;$('#intro').textContent=L.intro;$('#next').textContent='Επόμενη　'+lessons[(i+1)%12].id+' →';show();window.scrollTo(0,0)}
 function show(){
-$('.tabs').innerHTML=['Εργαστήριο','Θεωρία','Αυτοαξιολόγηση'].map((t,i)=>'<button class="'+(tab===i?'chosen':'')+'" onclick="tab='+i+';show()">'+t+'</button>').join('')
+$('.tabs').innerHTML=['Εργαστήριο','Θεωρία','Quiz ενότητας'].map((t,i)=>'<button class="'+(tab===i?'chosen':'')+'" onclick="tab='+i+';show()">'+t+'</button>').join('')
 let box=$('section')
-if(tab===1){box.innerHTML='<article><h2>'+L.name+'</h2><div class="formula">'+L.formula+'</div><p>'+L.body+'</p><small>Υλικό διάλεξης 12YE01 · '+L.id+'</small></article>';return}
+if(!tab&&L.advanced)return advanced();if(tab===1){box.innerHTML='<article><h2>'+L.name+'</h2><div class="formula">'+L.formula+'</div><p>'+L.body+'</p><small>Υλικό διάλεξης 12YE01 · '+L.id+'</small></article>';return}
 if(tab===2){box.innerHTML=L.questions.map((q,j)=>{
 let [title,...a]=q.split('|');a.pop();let k=(index+j*2)%3
 return '<article class="quiz"><h2>'+(j+1)+'. '+title+'</h2>'+seq(3,i=>'<button class="answer" onclick="check(this,'+j+','+((k+i)%3)+')">'+a[(k+i)%3]+'</button>').join('')+'<div role="status"></div></article>'}).join('');return}
@@ -93,7 +109,7 @@ function check(el,j,i){
 let parent=el.parentNode;parent.querySelectorAll('button').forEach(b=>b.className='answer');el.classList.add(i?'bad':'good');parent.lastElementChild.textContent=i?'Δοκιμάστε ξανά.':'Σωστά. '+L.questions[j].split('|').pop()
 if(!i){done[L.id+'-'+j]=true;try{localStorage.ts12=JSON.stringify(done)}catch{}progressUpdate()}}
 const colors=['#255cd9','#e77823','#098779']
-function refresh(){
+function refresh(){if(L.advanced)return calculate();
 let p=[...document.querySelectorAll('input')]
 if(index===10)p[1].max=p[0].value
 data=L.calc(...p.map(v=>{v.parentNode.querySelector('output').textContent=fmt(+v.value);return +v.value}))
@@ -102,19 +118,251 @@ $('.legend').innerHTML=Object.keys(y).map((t,i)=>'<span><i class="dot" style="ba
 $('.stats').innerHTML=seq(3,i=>'<div><small>'+a[i*2]+'</small><strong>'+fmt(a[i*2+1])+'</strong></div>').join('')
 $('.note').innerHTML='<b>Παρατήρηση</b>　'+n;$('#tip').textContent=L.axis;$('canvas').ariaLabel=L.chart+' · '+n;draw()}
 function draw(){
-let c=$('canvas');if(!c)return
+let c=$('canvas');if(!c||!data||c.hidden)return
 let w=c.clientWidth,h=c.clientHeight,d=devicePixelRatio;c.width=w*d;c.height=h*d
 let g=c.getContext('2d');g.scale(d,d)
 let [x,y]=data,v=Object.values(y),lo=Math.min(0,...v.flat()),hi=Math.max(0,...v.flat())||1
-let Y=z=>12+(hi-z)/(hi-lo)*(h-43),bars=index===10,dx=(w-77)/(x.length-1+Number(bars));points=x.map((_,i)=>52+(i+(bars?.5:0))*dx)
+let Y=z=>12+(hi-z)/(hi-lo)*(h-43),bars=index===10&&!sub,dx=(w-77)/(x.length-1+Number(bars));points=x.map((_,i)=>52+(i+(bars?.5:0))*dx)
 g.font='12px Arial';g.fillStyle='#60708a';g.textAlign='right'
 for(let i=0;i<=4;i++){let z=lo+(hi-lo)*i/4,t=Y(z);g.fillText(fmt(+z.toPrecision(3)),46,t+4,44);g.fillStyle='#e2e8f1';g.fillRect(52,t,w-77,1);g.fillStyle='#60708a'}
 g.textAlign='center';let ticks=Math.min(x.length-1,w<470?4:7)
 for(let j=0;j<=ticks;j++){let i=Math.round(j*(x.length-1)/ticks);g.fillText(fmt(x[i]),points[i],h-9)}
 v.forEach((s,j)=>{g.beginPath();g.strokeStyle=g.fillStyle=colors[j];g.lineWidth=j?2.4:2;g.lineJoin='round'
 s.forEach((z,i)=>{if(bars)g.fillRect(points[i]-dx*.32,Y(z),dx*.64,Y(0)-Y(z));else g.lineTo(points[i],Y(z))})
-if(!bars){if(j===1&&[0,11].includes(index))g.setLineDash([6,5]);g.stroke();if(!j){g.lineTo(points.at(-1),Y(0));g.lineTo(points[0],Y(0));g.fillStyle='#255cd911';g.fill()}}})}
-function csv(){let [x,y]=data,a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',[[L.axis,...Object.keys(y)].join(';'),...x.map((t,i)=>[t,...Object.values(y).map(v=>v[i])].map(z=>String(z).replace('.',',')).join(';'))].join('\n')],{type:'text/csv'}));a.download='12YE01-'+L.id+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
-$('#menu').onclick=()=>$('aside').classList.toggle('open');$('#next').onclick=()=>go((index+1)%12)
-window.onresize=draw;window.onhashchange=()=>{let i=lessons.findIndex(l=>l.id===decodeURIComponent(location.hash.slice(1)));start(i<0?7:i)};window.onhashchange()
+if(!bars){if(j===1&&[0,11].includes(index)&&!sub)g.setLineDash([6,5]);g.stroke();g.setLineDash([]);if(!j&&!bars){g.lineTo(points[points.length-1],Y(0));g.lineTo(points[0],Y(0));g.fillStyle='#255cd911';g.fill()}}})}
+function csv(){let [x,y]=data,a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',[[L.axis,...Object.keys(y)].join(';'),...x.map((t,i)=>[t,...Object.values(y).map(v=>v[i])].map(z=>String(z).replace('.',',')).join(';'))].join('\n')],{type:'text/csv'}));a.download='12YE01-'+L.id+'-'+sub+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+$('#menu').onclick=()=>$('aside').classList.toggle('open');
+// Εργαστήρια 12YE01
+const dot=(x,y)=>sum(x.map((v,i)=>v*y[i])),mean=x=>sum(x)/x.length,diff=x=>x.slice(1).map((v,i)=>v-x[i]),time=n=>seq(n,i=>i+1),center=x=>x.map((v,i)=>v-meanCache(x)),av=new WeakMap()
+function meanCache(x){if(!av.has(x))av.set(x,mean(x));return av.get(x)}
+function ols(y,X){
+ let n=y.length,k=X[0].length,Q=[],R=[],b=[],inv=[]
+ for(let j=0;j<k;j++){
+ let z=X.map(r=>r[j]),v=z.slice();R[j]=Array(k).fill(0)
+ for(let i=0;i<j;i++){let r=dot(v,Q[i]);R[i][j]=r;v=v.map((t,h)=>t-r*Q[i][h])}
+ let d=R[j][j]=Math.sqrt(dot(v,v));if(d<1e-10*Math.max(1,Math.sqrt(dot(z,z))))throw Error('Οι στήλες είναι γραμμικά εξαρτημένες. Δοκιμάστε άλλη σειρά ή λιγότερες υστερήσεις.')
+ Q.push(v.map(t=>t/d))}
+ for(let j=k-1;j>=0;j--){
+ let back=f=>sum(seq(k-j-1,m=>R[j][j+m+1]*f(j+m+1)))
+ b[j]=(dot(y,Q[j])-back(i=>b[i]))/R[j][j]
+ inv[j]=seq(k,h=>((j===h?1:0)-back(i=>inv[i][h]))/R[j][j])}
+ let e=y.map((t,i)=>t-dot(X[i],b)),rss=dot(e,e),s=Math.sqrt(rss/(n-k)),se=inv.map(row=>s*Math.sqrt(dot(row,row)))
+ if(!(s>1e-12))throw Error('Μηδενική διακύμανση καταλοίπων. Ο έλεγχος δεν ορίζεται.')
+ return {n,k,b,e,rss,s,se,t:b.map((v,i)=>v/se[i]),r2:1-rss/dot(center(y),center(y))}
+}
+function adf(y,p,d,start=p){
+ let z=diff(y),t=seq(z.length-start,i=>i+start)
+ return ols(z.slice(start),t.map(i=>[y[i],...[1,i+2].slice(0,d),...seq(p,j=>z[i-j-1])]))
+}
+function pp(y,h,d){
+ let a=adf(y,0,d),g=a.rss/a.n,f=g,rows=[]
+ for(let j=1;j<=h;j++){let v=dot(a.e.slice(j),a.e)/a.n,w=1-j/(h+1);f+=2*w*v;rows.push([j,w,v,2*w*v])}
+ let first=a.t[0]*Math.sqrt(g/f),corr=a.n*(f-g)*a.se[0]/(2*Math.sqrt(f)*a.s)
+ return {a,g,f,first,corr,t:first-corr,rows}
+}
+const table=(heads,rows)=>'<div class="scroll"><table><thead><tr>'+heads.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+fmt(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+const decision=(t,c)=>t<c?'Απόρριψη':'Μη απόρριψη',cv=[[-2.565,-1.939,-1.615],[-3.433,-2.862,-2.567],[-3.963,-3.412,-3.127],[-3.9,-3.337,-3.046],[-4.326,-3.78,-3.495]]
+const alpha=['Σημαντικότητα', ['1%','5%','10%'],0,0,1],det=['Προσδιοριστικοί όροι',['Χωρίς όρους','Σταθερός','Σταθερός και τάση'],0,0,1],order=['Μετασχηματισμός',['Επίπεδα','Πρώτες διαφορές','Δεύτερες διαφορές'],0,0,0],lags=['Υστερήσεις p',0,8,1,1],size=['Παρατηρήσεις T',60,400,20,160],rho=['Επιμονή ρ',0,1,.01,.94],ma=['Σφάλμα MA(1) · θ',-.9,.9,.05,.45],mode=['Διαδικασία',['AR(1) με σφάλμα MA','Τυχαίος περίπατος','Στάσιμη γύρω από τάση','I(2)'],0,0,0]
+let custom=null,extra='',task=null
+function series(m,r,q,n){
+ if(custom)return custom[0]
+ let e=noise(),z=0,w=0,u=0
+ return time(n).map(i=>{let v=e();z=(m===1||m===3?1:r)*z+v+q*u;u=v;w+=z;return m===3?w:m===2?z+.08*i:z})
+}
+const transform=(y,k)=>k?transform(diff(y),k-1):y
+function challenge(q,v,why){task={q,v,why}}
+const labs=lessons.map(l=>[{...l,short:l.name}])
+function lab(i,short,title,intro,params,calc,formula,body,chart=short,axis='Περίοδος t'){
+ labs[i].push({...lessons[i],short,title,intro,params,calc,formula,body,chart,axis,advanced:true})
+}
+const cvNote='Οι ασυμπτωτικές κρίσιμες τιμές προέρχονται από την 11Α, διαφάνεια 8. Η 09 χρησιμοποιεί και στρογγυλοποιημένο πίνακα. Σε μικρά δείγματα οι αποφάσεις μπορεί να διαφέρουν από το λογισμικό.'
+function unit(type){
+ let isPP=type==='PP',both=type==='Σύγκριση'
+ lab(7,type,both?'ADF και PP στο ίδιο δείγμα':isPP?'Phillips–Perron · διόρθωση HAC':'Επαυξημένος έλεγχος Dickey–Fuller',both?'Ελέγξτε την ίδια σειρά στα επίπεδα και στις δύο πρώτες τάξεις διαφορών.':isPP?'Αυξήστε το εύρος h και εντοπίστε πώς αλλάζει η διόρθωση της στατιστικής DF.':'Επιλέξτε εξίσωση και υστερήσεις. Ελέγξτε τη H₀ της μοναδιαίας ρίζας έναντι της στασιμότητας με τους επιλεγμένους όρους.',
+ [order,det,...(isPP?[]:[lags]),...(isPP||both?[['Εύρος HAC · h',0,14,1,4]]:[]),alpha,mode,rho,ma,size],(k,d,...args)=>{
+ let p=isPP?0:args.shift(),h=isPP||both?args.shift():0,[a,m,r,q,n]=args,z=series(m,r,q,n),y=transform(z,k),A=adf(y,p,d),P=pp(y,h,d),c=cv[d][a],t=isPP?P.t:A.t[0]
+ let names=['Yₜ₋₁','Σταθερά','Τάση'].slice(0,d+1).concat(time(p).map(i=>'ΔYₜ₋'+i))
+ extra='<h2>H₀ · Μοναδιαία ρίζα</h2>'+table(['Έλεγχος','T ωφέλιμο','Στατιστική','Κρίσιμη τιμή','Απόφαση'],[...(!isPP?[['ADF',A.n,A.t[0],c,decision(A.t[0],c)]]:[]),...(isPP||both?[['PP',P.a.n,P.t,c,decision(P.t,c)]]:[])])
+ if(both)extra+='<h3>Από τα επίπεδα στις διαφορές</h3>'+table(['Σειρά','ADF','Απόφαση','PP','Απόφαση'],['Y','ΔY','Δ²Y'].map((l,i)=>{let v=transform(z,i),b=adf(v,p,d).t[0],u=pp(v,h,d).t;return [l,b,decision(b,c),u,decision(u,c)]}))+'<p>Εδώ κρατάμε τους ίδιους όρους για σύγκριση. Στην πράξη επανεξετάζουμε την ανάγκη τάσης και σταθεράς μετά τη διαφοροποίηση. Σταματάμε στην πρώτη επαρκή ένδειξη στασιμότητας.</p>'
+ else if(isPP)extra+='<h3>Από τον DF στον PP</h3>'+table(['t DF','γ₀','f₀','Πρώτος όρος','Διόρθωση','t PP'],[[P.a.t[0],P.g,P.f,P.first,P.corr,P.t]])+(h?table(['j','Βάρος Bartlett','γⱼ','Συμβολή στο f₀'],P.rows):'Για h = 0 η διόρθωση μηδενίζεται.')
+ else extra+='<h3>Εκτίμηση OLS · Y η επιλεγμένη σειρά</h3>'+table(['Όρος','Εκτίμηση','Τυπικό σφάλμα','Λόγος t'],names.map((l,i)=>[l,A.b[i],A.se[i],A.t[i]]))
+ extra+='<small>'+cvNote+'</small>'
+ challenge('Πόσες παρατηρήσεις αξιοποιεί η παλινδρόμηση '+(isPP?'PP':'ADF')+';',A.n,'Αφαιρούμε μία παρατήρηση για τη διαφορά και p για τις υστερήσεις από την επιλεγμένη σειρά.')
+ return [time(y.length),{'Επιλεγμένη σειρά':y},both?['ADF',t,'PP',P.t,'Κρίσιμη τιμή',c]:['t '+type,t,'Κρίσιμη τιμή',c,'H₀',decision(t,c)],(both&&(t<c)!=(P.t<c)?'Οι αποφάσεις διαφέρουν. Εξετάστε υστερήσεις, εύρος διόρθωσης και μέγεθος δείγματος. ':t<c?'Υπάρχουν ενδείξεις υπέρ της εναλλακτικής. ':'Δεν απορρίπτουμε τη μοναδιαία ρίζα. Αυτό δεν αποδεικνύει ότι υπάρχει. ')+'Η σύγκριση γίνεται στην αριστερή ουρά με μη στρογγυλοποιημένες τιμές.']
+ },isPP?'t PP = t DF √(γ₀/f₀) − T(f₀ − γ₀) SE(β̂)/(2s√f₀)':'ΔYₜ = α + γt + βYₜ₋₁ + Σ δᵢ ΔYₜ₋ᵢ + uₜ','09 · διαφάνειες 45–48. Ο ADF προσθέτει υστερήσεις των διαφορών. Ο PP χρησιμοποιεί την παλινδρόμηση DF και διόρθωση Newey–West με βάρη 1 − j/(h+1). H₀ β = 0 έναντι β < 0. Οι όροι α και γ εισάγονται σύμφωνα με την επιλογή. Στις προσομοιώσεις το σφάλμα είναι εₜ + θ εₜ₋₁. Στις διαδικασίες τυχαίου περιπάτου και I(2) το ρ τίθεται αυτόματα ίσο με 1.','Σειρά προς έλεγχο')
+}
+unit('ADF');unit('PP');unit('Σύγκριση')
+lab(7,'AIC / BIC','Επιλογή υστερήσεων ADF','Χρησιμοποιήστε κοινή περίοδο εκτίμησης για όλες τις υποψήφιες εξισώσεις.',[det,['Μέγιστο p',2,12,1,8],rho,ma,size],(d,h,r,q,n)=>{
+ let y=series(0,r,q,n),x=seq(h+1,i=>i),rows=x.map(p=>{let a=adf(y,p,d,h),v=a.n*Math.log(a.rss/a.n);return [p,v+2*a.k,v+a.k*Math.log(a.n),a.t[0],acf(a.e,1)]})
+ let values=j=>rows.map(row=>row[j]),best=j=>values(j).indexOf(Math.min(...values(j)))
+ extra=table(['p','AIC','BIC','t ADF','ACF₁ καταλοίπων'],rows)
+ challenge('Ποιο p ελαχιστοποιεί το BIC;',best(2),'Συγκρίνουμε τις τιμές στην ίδια στήλη για το ίδιο δείγμα.')
+ return [x,{AIC:values(1),BIC:values(2)},['p κατά AIC',best(1),'p κατά BIC',best(2),'Κοινό T',y.length-h-1],'Επιλέξτε το ελάχιστο και εξετάστε αν απομένει αυτοσυσχέτιση στα κατάλοιπα. Ο ADF στην αντίστοιχη καρτέλα επανεκτιμάται με όλες τις διαθέσιμες παρατηρήσεις.']
+},'AIC = T ln(RSS/T) + 2k　 ·　 BIC = T ln(RSS/T) + k ln T','Παραλείπονται κοινές σταθερές. Το k μετρά τους εκτιμώμενους συντελεστές. Τα κριτήρια συγκρίνονται μόνο μεταξύ υποδειγμάτων για την ίδια εξαρτημένη μεταβλητή και το ίδιο δείγμα.','Κριτήρια πληροφορίας','Υστερήσεις p')
+function acf(y,j){let v=center(y);return dot(v.slice(j),v)/dot(v,v)}
+lab(7,'ACF','Πόσο γρήγορα εξασθενεί η μνήμη;','Συγκρίνετε το διάγραμμα αυτοσυσχετίσεων των επιπέδων με αυτό των διαφορών.',[order,mode,rho,ma,size],(k,m,r,q,n)=>{
+ let y=transform(series(m,r,q,n),k),x=time(20),v=x.map(j=>acf(y,j)),b=1.96/Math.sqrt(y.length)
+ challenge('Υπολογίστε το άνω προσεγγιστικό όριο 95% για λευκό θόρυβο.',b,'Διαιρούμε το 1,96 με τη ρίζα του πλήθους παρατηρήσεων.')
+ return [x,{'ACF':v,'Άνω όριο':x.map(()=>b),'Κάτω όριο':x.map(()=>-b)},['ACF₁',v[0],'ACF₅',v[4],'T',y.length],'Τα όρια είναι σημειακά και προσεγγιστικά για λευκό θόρυβο. Η αργή απόσβεση από μόνη της δεν αποδεικνύει μοναδιαία ρίζα.']
+},'rₖ = Σ (Yₜ − Ȳ)(Yₜ₋ₖ − Ȳ) / Σ (Yₜ − Ȳ)²','Για στάσιμο AR(1) με λευκό θόρυβο η θεωρητική αυτοσυσχέτιση είναι ρᵏ. Θέστε θ = 0 και συγκρίνετε με το δείγμα.','Δειγματική αυτοσυσχέτιση','Υστέρηση')
+lab(7,'Monte Carlo','Πόσο συχνά απορρίπτουμε τη H₀;','Εκτελέστε 100 επαναλήψεις για δύο διαδικασίες με ίδιες καινοτομίες. Παρατηρήστε τη δύναμη κοντά στη μονάδα.',[['Εναλλακτική ρ',.5,.99,.01,.95],['Μέγεθος T',40,300,20,100],alpha],(r,n,a)=>{
+ let e=noise(),v=0,w=0,x=time(100),u=[],z=[]
+ for(let i of x){let y=0,b=0,t=[],s=[];for(let j=0;j<n;j++){let h=e();t.push(y=y+h);s.push(b=r*b+h)}
+ v+=+(adf(t,0,1).t[0]<cv[1][a]);w+=+(adf(s,0,1).t[0]<cv[1][a]);u.push(100*v/i);z.push(100*w/i)}
+ challenge('Πόσες φορές δεν απορρίφθηκε η ψευδής H₀;',100-w,'Αφαιρέστε από τις 100 επαναλήψεις τις ορθές απορρίψεις.')
+ return [x,{'ρ = 1':u,'ρ < 1':z},['Μέγεθος',v+'%','Δύναμη',w+'%','Σφάλμα ΙΙ',(100-w)+'%'],'Αυξήστε το T και συγκρίνετε τη δύναμη. Οι αναλογίες υπόκεινται σε δειγματική διακύμανση. Πατήστε «Νέο δείγμα» για νέα ομάδα 100 επαναλήψεων.']
+},'Μέγεθος = P(απόρριψη | H₀)　 ·　 Δύναμη = 1 − P(σφάλμα ΙΙ)','09 · διαφάνεια 48. DF με σταθερό όρο, p = 0, ανεξάρτητες κανονικές καινοτομίες, αρχική τιμή 0. Το γράφημα εμφανίζει σωρευτικά ποσοστά.','Ποσοστό απορρίψεων (%)','Επαναλήψεις')
+
+const pairMode=['Σενάριο',['Κοινή τάση','Ανεξάρτητοι περίπατοι'],0,0,0]
+function pair(m,n,r){
+ if(custom)return custom
+ let e=noise(),x=[],y=[],v=0,u=0
+ for(let i=0;i<n;i++){x.push(v+=e());u=(m?1:r)*u+e();y.push(m?u:2+1.5*v+u)}return [y,x]
+}
+function regress(y,x){return ols(y,x.map(v=>[1,v]))}
+lab(9,'Πλασματική OLS','Δύο ανεξάρτητοι περίπατοι','Αναζητήστε δείγμα με υψηλό R² πατώντας «Νέο δείγμα». Επαναλάβετε στις διαφορές.',[['Μορφή',['Επίπεδα','Διαφορές'],0,0,0],size],(k,n)=>{
+ let [y,x]=pair(1,n,1).map(z=>transform(z,k)),a=regress(y,x),dw=dot(diff(a.e),diff(a.e))/a.rss
+ challenge('Πόσες παρατηρήσεις μένουν μετά τον επιλεγμένο μετασχηματισμό;',y.length,'Η πρώτη διαφορά αφαιρεί μία παρατήρηση.')
+ extra=table(['Μορφή','R²','Κλίση','Συμβατικό t'],pair(1,n,1).slice(0,2).map((_,i)=>{let b=regress(...pair(1,n,1).map(z=>transform(z,i)));return [i?'Διαφορές':'Επίπεδα',b.r2,b.b[1],b.t[1]]}))
+ return [time(y.length),{'Y':y,'Πρόβλεψη OLS':x.map(t=>a.b[0]+a.b[1]*t)},['R²',a.r2,'t κλίσης',a.t[1],'Durbin–Watson',dw],'Οι δύο περίπατοι δημιουργούνται ανεξάρτητα. Το συνηθισμένο t στα επίπεδα δεν έχει εδώ την τυπική κατανομή αναφοράς.']
+},'DW = Σ(êₜ − êₜ₋₁)² / Σêₜ²','11Α · διαφάνειες 2–5. Η καλή προσαρμογή μιας παλινδρόμησης στα επίπεδα δεν αρκεί για να τεκμηριώσει μακροχρόνια σχέση.','Πραγματικές και προσαρμοσμένες τιμές')
+for(let ecm of [false,true])lab(9,ecm?'Εκτίμηση ECM':'Έλεγχος EG',ecm?'Εκτίμηση διόρθωσης σφάλματος':'Engle–Granger σε δύο βήματα',ecm?'Εκτιμήστε τη βραχυχρόνια εξίσωση με τον υστερημένο όρο ισορροπίας.':'Εκτιμήστε τη μακροχρόνια σχέση και ελέγξτε τα κατάλοιπα με ειδικές κρίσιμες τιμές.',[pairMode,['Επιμονή απόκλισης',0,.99,.01,.75],lags,alpha,size],(m,r,p,a,n)=>{
+ let [y,x]=pair(m,n,r),b=regress(y,x),u=b.e,A=adf(u,p,0),t=A.t[0],c=cv[3][a],dx=diff(x),dy=diff(y),E=ols(dy,dx.map((v,i)=>[1,v,u[i]]))
+ extra='<h2>1 · Yₜ = α + βXₜ + uₜ</h2>'+table(['α̂','β̂','R²','T'],[[...b.b,b.r2,y.length]])+'<h2>2 · ADF στα εκτιμημένα κατάλοιπα</h2>'+table(['p','t EG','Κρίσιμη EG','H₀ μη συνολοκλήρωσης'],[[p,t,c,decision(t,c)]])+'<p>Χωρίς νέα σταθερά ή τάση. Η αρχική OLS περιλαμβάνει σταθερά. Απαιτείται προηγούμενη τεκμηρίωση ότι X και Y είναι I(1).</p><small>'+cvNote+'</small>'
+ if(ecm)extra+='<h2>3 · Βραχυχρόνια εξίσωση</h2>'+table(['Όρος','Εκτίμηση','Συμβατικό SE'],['Σταθερά','ΔXₜ','êₜ₋₁'].map((l,i)=>[l,E.b[i],E.se[i]]))+'<p>Η απλή εξίσωση προϋποθέτει κατάλληλη δυναμική και εξωγένεια. Ελέγξτε τα κατάλοιπα πριν από συμπεράσματα.</p>'
+ challenge(ecm?'Για êₜ₋₁ = 2, ποια είναι η συμβολή του όρου διόρθωσης;':'Πόσες παρατηρήσεις χρησιμοποιεί το δεύτερο βήμα;',ecm?2*E.b[2]:A.n,ecm?'Πολλαπλασιάστε τον εκτιμημένο συντελεστή προσαρμογής με το 2.':'Από το T αφαιρέστε 1 + p.')
+ return [time(ecm?dy.length:y.length),ecm?{'ΔY':dy,'Εκτίμηση':dy.map((v,i)=>v-E.e[i])}:{'Κατάλοιπα OLS':u},ecm?['Κλίση ΔX',E.b[1],'Προσαρμογή',E.b[2],'R² ECM',E.r2]:['β̂',b.b[1],'t EG',t,'Κρίσιμη τιμή',c],t<c?'Απορρίπτουμε τη μη συνολοκλήρωση, υπό τις προϋποθέσεις της μεθόδου.':'Δεν απορρίπτουμε τη μη συνολοκλήρωση. Η ερμηνεία του ECM ως μηχανισμού επαναφοράς δεν τεκμηριώνεται.']
+},ecm?'ΔYₜ = c + δΔXₜ + γêₜ₋₁ + vₜ':'Δêₜ = βêₜ₋₁ + Σ δᵢ Δêₜ₋ᵢ + vₜ','11Α · διαφάνειες 6–14. Στο πρώτο σενάριο Y = 2 + 1,5X + u, όπου X τυχαίος περίπατος και u στάσιμη AR(1). Στο δεύτερο οι σειρές είναι ανεξάρτητοι τυχαίοι περίπατοι. Ο έλεγχος χρησιμοποιεί εκτιμημένα κατάλοιπα και δεν γνωρίζει το σενάριο.',ecm?'Εκτίμηση της μεταβολής':'Απόκλιση από την εκτιμημένη σχέση')
+lab(10,'Trace / Max','Διαδοχικοί έλεγχοι Johansen','Επιλέξτε το παράδειγμα gretl ή ένα διδακτικό σενάριο. Εντοπίστε την πρώτη μη απόρριψη για κάθε έλεγχο.',[['Πίνακας',['gretl · διαφάνεια 22','Τρεις σειρές','Διαφωνία ελέγχων','Καμία σχέση'],0,0,0],alpha],(s,a)=>{
+ let [u,v]=[[[0,.2717],[0,.2717]],[[.001,.024,.32],[.004,.038,.32]],[[.003,.036,.2],[.02,.087,.2]],[[.24,.42],[.27,.42]]][s],x=seq(u.length,i=>i),cut=[.01,.05,.1][a],rank=y=>y.findIndex(t=>t>=cut)<0?y.length:y.findIndex(t=>t>=cut),r=rank(u),j=rank(v)
+ let msg=(i,k)=>i>k?'—':i===k?'Στάση':'Απόρριψη'
+ extra=table(['r','p Trace','Trace','p Max','Max'],x.map(i=>[i,u[i]||'< 0,0001',msg(i,r),v[i]||'< 0,0001',msg(i,j)]))+(s?'Υποθετικές τιμές p για εξάσκηση στον κανόνα διαδοχικών αποφάσεων.':table(['r','Ιδιοτιμή','Trace','Max'],[[0,.52096,43.894,42.686],[1,.020612,1.208,1.208]])+'gretl · T = 58, VAR(2), μη περιορισμένη σταθερά. Χρησιμοποιούνται οι μη διορθωμένες τιμές p.')
+ challenge('Πόσες κοινές τάσεις προκύπτουν με τον έλεγχο ίχνους;',x.length-r,'Αφαιρούμε από το πλήθος των μεταβλητών τον εκτιμημένο βαθμό.')
+ return [x,{'p Trace':u,'p Max':v,'α':x.map(()=>cut)},['r Trace',r,'r Max',j,'Τάσεις Trace',x.length-r],r===j?'Οι δύο έλεγχοι συμφωνούν. Οι παύλες δείχνουν υποθέσεις που δεν χρειάζεται να ελεγχθούν.':'Οι έλεγχοι διαφωνούν. Επανεξετάστε το μήκος υστέρησης, τους προσδιοριστικούς όρους και τη διαγνωστική του συστήματος.']
+},'Trace = −T Σᵢ₌ᵣ₊₁ⁿ ln(1−λᵢ)　 ·　 Max = −T ln(1−λᵣ₊₁)','11Β · διαφάνειες 13 και 22. Ο έλεγχος ίχνους εξετάζει βαθμό το πολύ r έναντι μεγαλύτερου βαθμού. Ο Max εξετάζει r έναντι r+1. Ξεκινάμε από μηδέν.','Τιμές p ανά υπόθεση','Βαθμός r')
+lab(10,'Ιδιοτιμές','Υπολογίστε τις στατιστικές Johansen','Αλλάξτε τις δύο ιδιοτιμές και συγκρίνετε το άθροισμα με τη μεγαλύτερη επιμέρους συμβολή.',[['Ιδιοτιμή Α',.001,.95,.001,.521],['Ιδιοτιμή Β',.001,.95,.001,.021],['Ωφέλιμο T',30,250,1,58]],(a,b,n)=>{
+ let l=[a,b].sort((a,b)=>b-a),v=l.map(z=>-n*Math.log(1-z))
+ challenge('Ποια είναι η Trace για r = 0;',sum(v),'Αθροίστε τις δύο επιμέρους συμβολές.')
+ return [[0,1],{Trace:[sum(v),v[1]],Max:v},['Trace₀',sum(v),'Max₀',v[0],'Trace₁',v[1]],'Οι ιδιοτιμές ταξινομούνται κατά φθίνουσα σειρά. Για την τελευταία υπόθεση οι δύο στατιστικές συμπίπτουν. Για απόφαση χρειάζονται οι κατάλληλες κρίσιμες τιμές.']
+},'Trace₀ = Max₀ + Max₁','Οι ιδιοτιμές εδώ δίνονται ως είσοδοι. Οι προεπιλογές είναι στρογγυλοποιήσεις του παραδείγματος της 11Β.','Στατιστικές ανά υπόθεση','Βαθμός r')
+lab(11,'Bounds test','Έλεγχος ορίων ARDL','Αναλύστε το παράδειγμα φυσικού αερίου της διαφάνειας 18. Δοκιμάστε τιμές εντός και εκτός των ορίων.',[['Στατιστική F',0,12,.01,9.04],alpha,['Μέγιστη τάξη',['I(0) ή I(1)','Υπάρχει I(2)'],0,0,0]],(f,a,b)=>{
+ let bounds=[[6.84,7.84],[4.94,5.73],[4.04,4.78]],[l,h]=bounds[a],x=seq(13,i=>i)
+ extra=table(['α','I(0)','I(1)'],bounds.map((v,i)=>[['1%','5%','10%'][i],...v]))+'11Γ · διαφάνεια 18. Case III, k = 1, T = 195, ασυμπτωτικά όρια. Αρχική F = 9,042123. Το παράδειγμα διαφέρει από το υπόδειγμα δύο ερμηνευτικών μεταβλητών της καρτέλας ECM.'
+ challenge('Πόσο είναι το πλάτος της ζώνης αβεβαιότητας;',h-l,'Άνω όριο μείον κάτω όριο.')
+ return [x,{'F':x.map(()=>f),'I(0)':x.map(()=>l),'I(1)':x.map(()=>h)},['Κάτω',l,'Άνω',h,'F',f],b?'Με σειρά I(2) ο συγκεκριμένος έλεγχος δεν εφαρμόζεται.':f>h?'Απορρίπτουμε τη H₀ απουσίας σχέσης στα επίπεδα. Ελέγξτε και την πιθανότητα εκφυλισμένης σχέσης.':f<l?'Δεν απορρίπτουμε την H₀ απουσίας σχέσης στα επίπεδα.':'Στα όρια ή μεταξύ τους το συμπέρασμα παραμένει ασαφές.']
+},'H₀ · όλοι οι συντελεστές των υστερημένων επιπέδων είναι μηδέν','Τα όρια εξαρτώνται από τους προσδιοριστικούς όρους και το πλήθος των ερμηνευτικών μεταβλητών. Ελέγχουμε προηγουμένως την τάξη ολοκλήρωσης και τη δυναμική εξειδίκευση.','Θέση της F μεταξύ των ορίων','Κλίμακα')
+lab(11,'Δυναμικός πολλαπλασιαστής','Μόνιμη αύξηση της X','Διαχωρίστε την επίδραση στην πρώτη περίοδο από τη μακροχρόνια μεταβολή.',[['Άμεση επίδραση',0,2,.05,.3],['θ₁',-1.8,-.1,.05,-.4],['θ₂',.1,1,.05,.6]],(b,a,c)=>{
+ let x=seq(26,i=>i),v=-c/a
+ challenge('Ποια είναι η επίδραση στο h = 1;',b+a*b+c,'Στην αρχική τιμή δ προσθέτουμε θ₁δ + θ₂.')
+ return [x,{'Σωρευτική επίδραση':x.map(i=>v+(b-v)*(1+a)**i),'Μακροχρόνια':x.map(()=>v)},['Άμεση',b,'Μετά μία περίοδο',b+a*b+c,'Μακροχρόνια',v],'Η X αυξάνεται κατά μία μονάδα στο h = 0 και διατηρείται στο νέο επίπεδο. Η Z μένει αμετάβλητη.']
+},'m₀ = δ　 ·　 mₕ = (1 + θ₁)mₕ₋₁ + θ₂','11Γ · διαφάνειες 11–12. Στο συγκεκριμένο δυναμικό υπόδειγμα ο πολλαπλασιαστής συγκλίνει στο −θ₂/θ₁ για |1 + θ₁| < 1.','Διαδρομή της απόκρισης','Ορίζοντας h')
+
+lab(0,'Τετραγωνική','Πότε αλλάζει πρόσημο η οριακή επίδραση;','Εντοπίστε το μέγιστο της παραβολής.',[['β',1,5,.25,3],['γ',-.8,-.25,.05,-.3]],(b,c)=>{
+ let x=seq(101,i=>i/10),m=-b/(2*c),f=z=>2+b*z+c*z*z
+ challenge('Για ποια τιμή X μεγιστοποιείται το Y;',m,'Θέτουμε την πρώτη παράγωγο ίση με μηδέν.')
+ return [x,{Y:x.map(f),'Οριακή επίδραση':x.map(z=>b+2*c*z)},['X*',m,'Y*',f(m),'Δεύτερη παράγωγος',2*c],'Αριστερά από το μέγιστο η παράγωγος είναι θετική. Δεξιά είναι αρνητική.']
+},'Y = 2 + βX + γX²','Η αρνητική δεύτερη παράγωγος εξασφαλίζει μέγιστο.','Προϊόν και παράγωγος','X')
+lab(1,'2SLS','Δύο στάδια με εργαλείο Z','Συγκρίνετε OLS και 2SLS όταν η X συσχετίζεται με το σφάλμα της εξίσωσης Y.',[['Ισχύς π',0,2,.05,1],['Ενδογένεια λ',0,2,.1,1],size],(p,l,n)=>{
+ let e=noise(),z=[],x=[],y=[]
+ for(let i=0;i<n;i++){let h=e(),v=e(),w=p*h+l*v+e();z.push(h);x.push(w);y.push(1+2*w+v)}
+ let a=regress(x,z),xh=x.map((v,i)=>v-a.e[i]),b=regress(y,xh),c=regress(y,x)
+ extra=table(['Στάδιο','Σταθερά','Κλίση'],[['X σε Z',...a.b],['Y σε X̂',...b.b],['Y σε X',...c.b]])
+ challenge('Πόσο απέχει σε απόλυτη τιμή η OLS από την πραγματική κλίση;',Math.abs(c.b[1]-2),'Η πραγματική κλίση της Y είναι 2.')
+ return [time(n),{X:x,'Πρώτο στάδιο':xh},['OLS',c.b[1],'2SLS',b.b[1],'F πρώτου σταδίου',a.t[1]**2],p===0?'Το Z είναι άσχετο στον πληθυσμό. Η αριθμητική τιμή 2SLS δεν έχει αξιόπιστη ερμηνεία.':'Στο πείραμα το Z είναι εξωγενές. Μειώστε το π και παρατηρήστε την αστάθεια της 2SLS σε νέα δείγματα.']
+},'X = πZ + λu + v　 ·　 Y = 1 + 2X + u','Τα Z, u και v είναι ανεξάρτητα. Το πρώτο στάδιο χρησιμοποιεί όλες τις προκαθορισμένες μεταβλητές του απλού συστήματος. Τα συνήθη τυπικά σφάλματα της OLS στο δεύτερο στάδιο δεν είναι κατάλληλα.','X και προσαρμοσμένες τιμές')
+lab(2,'Jarque–Bera','Έλεγχος κανονικότητας','Προσθέστε μία ακραία παρατήρηση στις διαταραχές μιας παλινδρόμησης.',[['Μέγεθος μεταβολής',-12,12,.5,4],size],(a,n)=>{
+ let e=noise(),x=time(n),u=regress(x.map(i=>e()+(i===20?a:0)),x).e,s=Math.sqrt(dot(u,u)/n),m=k=>mean(u.map(v=>(v/s)**k)),b=m(3),c=m(4),j=n*(b*b+(c-3)**2/4)/6
+ challenge('Ποια είναι η υπερβάλλουσα κύρτωση;',c-3,'Αφαιρούμε το 3 από την κύρτωση.')
+ return [x,{'Κατάλοιπα':u},['Ασυμμετρία',b,'Κύρτωση',c,'JB',j],(j>5.991?'Απορρίπτουμε':'Δεν απορρίπτουμε')+' την κανονικότητα στο 5% με ασυμπτωτική κρίσιμη τιμή χ²(2) = 5,991.']
+},'JB = T[S² + (K − 3)²/4]/6','Ο έλεγχος συγκρίνει την ασυμμετρία και την κύρτωση με τις αντίστοιχες τιμές της κανονικής κατανομής.','Κατάλοιπα OLS')
+lab(3,'ARCH LM','Έλεγχος επιδράσεων ARCH','Χρησιμοποιήστε το T = 38 της άσκησης και μεταβάλετε το R² της βοηθητικής παλινδρόμησης.',[['T',20,120,1,38],['Τάξη p',1,3,1,2],['R²',0,1,.01,.18]],(n,p,r)=>{
+ let c=[0,3.84,5.99,7.81][p],x=seq(101,i=>i/100),v=(n-p)*r
+ challenge('Υπολογίστε τη LM.',v,'Πολλαπλασιάστε το R² με το T − p.')
+ return [x,{'LM':x.map(z=>z*(n-p)),'Κρίσιμη τιμή':x.map(()=>c)},['Ωφέλιμο T',n-p,'LM',v,'χ² στο 5%',c],(v>c?'Απορρίπτουμε':'Δεν απορρίπτουμε')+' την απουσία επιδράσεων ARCH. Το R² εισάγεται από τη βοηθητική παλινδρόμηση.']
+},'LM = (T − p)R²','Παλινδρομούμε τα τετράγωνα των καταλοίπων σε σταθερά και p δικές τους υστερήσεις. Η H₀ επιβάλλει μηδενικές κλίσεις.','Περιοχή απόρριψης','R²')
+lab(4,'Μερική προσαρμογή','Προσαρμογή στο επιθυμητό επίπεδο','Αλλάξτε την ταχύτητα μετάβασης από 0 προς τον στόχο των 100 μονάδων.',[['Ταχύτητα δ',.05,1,.05,.3]],d=>{
+ let x=seq(21,i=>i)
+ challenge('Πόσο είναι το Y₂;',100*(1-(1-d)**2),'Μετά από δύο περιόδους απομένει ποσοστό (1 − δ)² του αρχικού χάσματος.')
+ return [x,{'Y':x.map(i=>100*(1-(1-d)**i)),'Στόχος':x.map(()=>100)},['Y₁',100*d,'Συντελεστής Yₜ₋₁',1-d,'Χάσμα στο t=5',100*(1-d)**5],'Όσο αυξάνεται το δ τόσο ταχύτερα καλύπτεται το χάσμα.']
+},'ΔYₜ = δ(Y* − Yₜ₋₁)','Το γεωμετρικό σχήμα των υστερήσεων συνδέεται με την υπόθεση της σταδιακής προσαρμογής.','Πραγματικό και επιθυμητό επίπεδο')
+lab(5,'LR','Έλεγχος λόγου πιθανοφάνειας','Μεταβάλετε την απώλεια λογαριθμικής πιθανοφάνειας από τους περιορισμούς.',[['ln L περιορισμένου',-60,-50,.25,-53],['Περιορισμοί q',1,3,1,2]],(l,q)=>{
+ let x=seq(41,i=>-60+i/4),v=2*(-50-l),c=[0,3.841,5.991,7.815][q]
+ challenge('Υπολογίστε τη στατιστική LR.',v,'Διπλασιάστε τη διαφορά των μεγίστων.')
+ return [x,{LR:x.map(z=>2*(-50-z)),'Όριο':x.map(()=>c)},['ln L ελεύθερου',-50,'LR',v,'χ² στο 5%',c],(v>c?'Απορρίπτουμε':'Δεν απορρίπτουμε')+' τους περιορισμούς στο 5%.']
+},'LR = 2(ln Lᵤ − ln Lᵣ)','Η ασυμπτωτική προσέγγιση χ²(q) αφορά ένθετα υποδείγματα υπό τις συνήθεις συνθήκες κανονικότητας της ML.','LR και κρίσιμη τιμή','ln L περιορισμένου')
+lab(6,'Δυαδική X','Ακριβής μεταβολή πιθανότητας','Συγκρίνετε τις προβλέψεις Logit όταν η ψευδομεταβλητή D αλλάζει από 0 σε 1.',[['Σταθερά',-4,4,.2,-1],['Συντελεστής D',-3,3,.1,1]],(a,b)=>{
+ let p=z=>1/(1+Math.exp(-z)),x=seq(81,i=>i/10-4)
+ challenge('Ποια είναι η μεταβολή σε ποσοστιαίες μονάδες;',100*(p(a+b)-p(a)),'Αφαιρούμε τις πιθανότητες και πολλαπλασιάζουμε με 100.')
+ return [x,{'D = 0':x.map(p),'D = 1':x.map(v=>p(v+b))},['P₀',p(a),'P₁',p(a+b),'Λόγος odds',Math.exp(b)],'Για την επιλεγμένη σταθερά η διαφορά ισούται με '+fmt(100*(p(a+b)-p(a)))+' ποσοστιαίες μονάδες.']
+},'ΔP = Λ(α + β) − Λ(α)','Για δυαδικό ερμηνευτικό παράγοντα συγκρίνουμε δύο προβλέψεις διατηρώντας τους υπόλοιπους παράγοντες σταθερούς.','Πιθανότητες ανά σταθερά','Σταθερά α')
+lab(8,'Έλεγχος Granger','Ποια σειρά προηγείται;','Ελέγξτε και τις δύο κατευθύνσεις σε προσομοιωμένο στάσιμο VAR(1).',[['Μετάδοση X → Y',-.4,.4,.02,.22],['Μετάδοση Y → X',-.4,.4,.02,0],size],(a,b,n)=>{
+ let e=noise(),x=[0],y=[0];for(let i=0;i<n;i++){x.push(.4*x[i]+b*y[i]+e());y.push(.4*y[i]+a*x[i]+e())}
+ function test(v,w){let z=v.slice(1),r=regress(z,v.slice(0,-1)),u=ols(z,z.map((_,i)=>[1,v[i],w[i]]));return [r.rss,u.rss,(r.rss/u.rss-1)*(n-3)]}
+ let A=test(y,x),B=test(x,y)
+ extra=table(['Κατεύθυνση','RSSᵣ','RSSᵤ','F(1, T−3)'],[['X → Y',...A],['Y → X',...B]])
+ challenge('Πόσοι είναι οι βαθμοί ελευθερίας του παρονομαστή;',n-3,'Από το ωφέλιμο T αφαιρέστε τη σταθερά και τις δύο κλίσεις.')
+ return [time(n),{X:x.slice(1),Y:y.slice(1)},['F · X → Y',A[2],'F · Y → X',B[2],'T',n],'Κάθε H₀ αποκλείει την υστέρηση της άλλης σειράς. Συγκρίνετε με κρίσιμη F(1, '+(n-3)+') ως προσέγγιση. Η αιτιότητα κατά Granger αφορά πρόβλεψη.']
+},'F = (RSSᵣ − RSSᵤ) / [RSSᵤ/(T − 3)]','Οι διαγώνιοι συντελεστές είναι 0,4. Στις δύο εξισώσεις χρησιμοποιούνται ανεξάρτητες κανονικές καινοτομίες.','Διμεταβλητό VAR')
+
+let sub=0,hidden=false
+;['Cobb–Douglas','Αγορά','Chow','GARCH','Almon / Koyck','GLS / ML','Logit / Probit','AR(1)','Αντιδράσεις','Κοινή τάση','VECM','ECM'].forEach((t,i)=>labs[i][0].short=t)
+function selectLab(j){
+ sub=j;L=labs[index][j];tab=0;hidden=false
+ $('#code').textContent='12YE01   /   '+L.id+'   ·   '+lessons[index].name
+ $('h1').textContent=L.title;$('#intro').textContent=L.intro
+ $('#topics').innerHTML=labs[index].map((l,i)=>'<button class="'+(j===i?'sel':'')+'" onclick="switchLab('+i+')">'+l.short+'</button>').join('')
+ $('#next').textContent='Συνέχεια  →  '+(labs[index][j+1]?.short||lessons[(index+1)%12].name)
+ show();window.scrollTo(0,0)
+}
+function switchLab(i){history.pushState(null,'','#'+L.id+'-'+i);selectLab(i)}
+function openLab(i,j){
+ index=i;custom=null;seed=17;$('aside').classList.remove('open');progressUpdate();selectLab(labs[i][j]?j:0)
+}
+function navigate(i){let j=i===7?1:0;history.pushState(null,'','#'+lessons[i].id+'-'+j);openLab(i,j)}
+function route(){
+ let [key,num]=decodeURIComponent(location.hash.slice(1)).split('-'),i=lessons.findIndex(l=>l.id===key)
+ openLab(i<0?7:i,i<0?1:Number(num)||0)
+}
+function inputBox(){
+ let two=index===9
+ return '<details class="import"><summary>＋ Χρήση δικών μου δεδομένων</summary>Επικολλήστε '+(two?'δύο στήλες Y και X':'μία στήλη Y')+' από Excel, χωρίς επικεφαλίδες. Μία παρατήρηση ανά γραμμή, 40–2.000 ισαπέχουσες παρατηρήσεις, σε χρονική σειρά. Χρησιμοποιήστε tab ή ελληνικό ερωτηματικό μεταξύ στηλών. Η επεξεργασία γίνεται τοπικά.<textarea aria-label="Δεδομένα"></textarea><button onclick="loadData()">Υπολογισμός</button> <span id="err" role="alert"></span></details>'
+}
+function loadData(){
+ let a=$('textarea').value.trim().split(/\r?\n/).map(s=>s.trim().split(/[;\t]/).map(z=>z.trim()?Number(z.replace(',','.')):NaN)),k=index===9?2:1
+ if(a.length<40||a.length>2000||a.some(row=>row.length!==k||row.some(z=>!Number.isFinite(z)||Math.abs(z)>1e12))){$('#err').textContent='Ελέγξτε πλήθος γραμμών, αριθμούς, κενά και στήλες.';return}
+ custom=seq(k,j=>a.map(row=>row[j]));show()
+}
+function answer(){
+ let s=$('#response').value.trim(),v=Number(s.replace(',','.'))
+ $('#feedback').textContent=!s||!Number.isFinite(v)?'Γράψτε έναν αριθμό.':Math.abs(v-task.v)<.011?'Σωστά! '+task.why:'Δοκιμάστε ξανά. '+task.why
+}
+function reveal(){
+ hidden=!hidden;$('#facts').hidden=hidden;$('#results').hidden=hidden;$('#cover').textContent=hidden?'Εμφάνιση λύσης':'Απόκρυψη λύσης'
+}
+function advanced(){
+ let allow=index===7&&sub>0&&sub<6||index===9&&sub>=2
+ let controls=L.params.map(([t,l,h,s,v],i)=>{
+ let skip=custom&&allow&&[mode[0],rho[0],ma[0],size[0],pairMode[0],'Επιμονή απόκλισης'].includes(t)
+ return '<label '+(skip?'hidden':'')+'><span class="row">'+t+'<output></output></span>'+(Array.isArray(l)?'<select '+(t===mode[0]?'data-process':'')+' onchange="refresh()">'+l.map((n,j)=>'<option value="'+j+'" '+(v===j?'selected':'')+'>'+n+'</option>').join('')+'</select>':'<input type="range" min="'+l+'" max="'+h+'" step="'+s+'" value="'+v+'" oninput="refresh()">')+'</label>'}).join('')
+ $('section').innerHTML=(allow?(custom?'<p class="note">Δικά σας δεδομένα · T = '+custom[0].length+' <button onclick="custom=null;show()">Επιστροφή στην προσομοίωση</button></p>':inputBox()):'')+'<div class="grid"><div style="min-width:0"><article><div class="row"><h2>'+L.chart+'</h2><button id="export" onclick="csv()">↓ CSV</button></div><div class="legend"></div><canvas role="img"></canvas><div id="tip" class="muted"></div><div id="facts"></div></article><div id="mission"></div></div><article><div class="row"><h2>Παράμετροι</h2><button onclick="seed=17;show()">↺ Αρχικές</button></div>'+(!custom&&[1,2,7,8,9].includes(index)?'<button class="primary" style="margin-top:12px;width:100%" onclick="seed+=101;refresh()">↻ Νέο δείγμα</button>':'')+'<div id="controls">'+controls+'</div></article></div><div id="results"></div>'
+ refresh()
+ $('canvas').onpointermove=e=>{if(!data)return;let i=points.reduce((best,p,j)=>Math.abs(p-e.offsetX)<Math.abs(points[best]-e.offsetX)?j:best,0);$('#tip').textContent=L.axis+' = '+fmt(data[0][i])+'　'+Object.entries(data[1]).map(([k,v])=>k+' '+fmt(v[i])).join(' · ')}
+}
+function calculate(){
+ let process=document.querySelector('#controls select[data-process]');if(process){let locked=[1,3].includes(+process.value);for(let label of document.querySelectorAll('#controls label'))if(label.textContent.startsWith('Επιμονή ρ'))label.hidden=locked}
+ let args=[...document.querySelectorAll('#controls input,#controls select')].map(v=>{v.parentNode.querySelector('output').textContent=v.tagName==='INPUT'?fmt(+v.value):'';return +v.value})
+ extra='';task=null;let canvas=$('canvas')
+ try{data=L.calc(...args)}catch(e){data=null;canvas.hidden=true;$('#export').disabled=true;for(let s of ['.legend','#tip','#facts','#results'])$(s).innerHTML='';$('#mission').textContent=e.message;return}
+ canvas.hidden=false;$('#export').disabled=false
+ let [x,y,a,n]=data
+ $('.legend').innerHTML=Object.keys(y).map((t,i)=>'<span><i class="dot" style="background:'+colors[i]+'"></i>'+t+'</span>').join('')
+ $('#tip').textContent=L.axis;canvas.ariaLabel=L.chart
+ $('#facts').innerHTML='<div class="stats">'+seq(3,i=>'<div><small>'+a[i*2]+'</small><strong>'+fmt(a[i*2+1])+'</strong></div>').join('')+'</div>'
+ $('#mission').innerHTML='<div class="row"><b>Δοκίμασέ το</b><button id="cover" onclick="reveal()">'+(hidden?'Εμφάνιση λύσης':'Απόκρυψη λύσης')+'</button></div><p>'+task.q+'</p><form onsubmit="answer();return false"><input id="response" aria-label="Απάντηση" inputmode="decimal" placeholder="Αριθμός · 2 δεκαδικά"><button>Έλεγχος</button></form><div role="status" id="feedback"></div>'
+ $('#facts').hidden=hidden;$('#results').hidden=hidden;$('#results').innerHTML='<div class="note">'+n+'</div>'+(extra?'<article style="margin-top:14px">'+extra+'</article>':'')+'<details><summary>Λύση άσκησης</summary>'+task.why+' <b>'+fmt(task.v)+'</b></details>'
+ draw()
+}
+$('#next').onclick=()=>sub+1<labs[index].length?switchLab(sub+1):navigate((index+1)%12)
+window.onpopstate=route;route()
+
 </script></html>
